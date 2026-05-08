@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Вскрытие и ремонт замков — Каменск-Уральский</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="img/fav.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/fav.png">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-wrapper">
+    <img style="height: 45px;" src="img/logo.png" alt="">
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#steps">Этапы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="header-actions">
+      <a href="tel:+79999999999" class="header-phone"><i class="fas fa-phone-alt"></i><span>+7 (999) 999-99-99</span></a>
+      <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-primary header-btn"><i class="fab fa-telegram-plane"></i> Telegram</a>
+      <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline header-btn btn-max-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg>
+        MAX
+      </a>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" id="closeMenuBtn">&times;</button>
+    <div class="mobile-nav">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#steps">Этапы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="mobile-contacts">
+      <div class="contact-item"><i class="fas fa-phone-alt"></i><a href="tel:+79999999999">+7 (999) 999-99-99</a></div>
+      <div class="contact-item"><i class="fab fa-telegram-plane"></i><a href="https://t.me/maxlock_demo">Telegram</a></div>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="20" height="20"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg>
+        <a href="https://max.im/maxlock">MAX</a>
+      </div>
+    </div>
+  </div>
+</header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div>
+        <h1>Вскрытие и <span>ремонт замков</span> в Каменск-Уральске</h1>
+        <p>Вскрытие дверей и автомобилей, ремонт и замена замков. Работаем бережно, без повреждений. Гарантия на все работы.</p>
+        <div class="hero-stats">
+          <div class="stat-item"><div class="stat-number"><i class="fas fa-shield-alt"></i> 100%</div><span class="stat-label">гарантия без повреждений</span></div>
+          <div class="stat-item"><div class="stat-number"><i class="fas fa-calendar-alt"></i> 24/7</div><span class="stat-label">круглосуточный выезд</span></div>
+        </div>
+        <div class="hero-buttons">
+          <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Позвонить</a>
+          <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i> Telegram</a>
+          <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg> MAX</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-slider-container">
+          <div class="swiper hero-swiper">
+            <div class="swiper-wrapper" id="heroSliderWrapper"></div>
+          </div>
+        </div>
+        <div class="hero-pagination"></div>
+      </div>
+    </div>
+
+    <div class="brands-section">
+      <div class="brands-track">
+        <div class="brand-item"><img src="img/keys/logos/abloy.png" alt="abloy"></div>
+        <div class="brand-item"><img src="img/keys/logos/apecs.png" alt="apecs"></div>
+        <div class="brand-item"><img src="img/keys/logos/cisa.png" alt="cisa"></div>
+        <div class="brand-item"><img src="img/keys/logos/elbor.png" alt="elbor"></div>
+        <div class="brand-item"><img src="img/keys/logos/guard.png" alt="guard"></div>
+        <div class="brand-item"><img src="img/keys/logos/kaba.png" alt="kaba"></div>
+        <div class="brand-item"><img src="img/keys/logos/kale.png" alt="kale"></div>
+        <div class="brand-item"><img src="img/keys/logos/mettem.png" alt="mettem"></div>
+        <div class="brand-item"><img src="img/keys/logos/mottura.png" alt="mottura"></div>
+        <div class="brand-item"><img src="img/keys/logos/titan.png" alt="titan"></div>
+        <div class="brand-item"><img src="img/keys/logos/abloy.png" alt="abloy"></div>
+        <div class="brand-item"><img src="img/keys/logos/apecs.png" alt="apecs"></div>
+        <div class="brand-item"><img src="img/keys/logos/cisa.png" alt="cisa"></div>
+        <div class="brand-item"><img src="img/keys/logos/elbor.png" alt="elbor"></div>
+        <div class="brand-item"><img src="img/keys/logos/guard.png" alt="guard"></div>
+        <div class="brand-item"><img src="img/keys/logos/kaba.png" alt="kaba"></div>
+        <div class="brand-item"><img src="img/keys/logos/kale.png" alt="kale"></div>
+        <div class="brand-item"><img src="img/keys/logos/mettem.png" alt="mettem"></div>
+        <div class="brand-item"><img src="img/keys/logos/mottura.png" alt="mottura"></div>
+        <div class="brand-item"><img src="img/keys/logos/titan.png" alt="titan"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title"><span>Услуги</span><h2>Основные направления</h2></div>
+    <div class="services-grid">
+      <div class="service-card"><img src="img\keys\10.jpg" alt="Вскрытие дверей"><div class="service-content"><h3>Вскрытие дверей</h3><p>Аккуратное вскрытие входных дверей без повреждений.</p><div class="price">от 1500 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card"><img src="img\keys\22.jpg" alt="Вскрытие авто"><div class="service-content"><h3>Вскрытие авто</h3><p>Помощь при блокировке автомобиля и потере ключей.</p><div class="price">от 2000 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card"><img src="img\keys\1.jpg" alt="Ремонт Cisa"><div class="service-content"><h3>Ремонт замка Cisa</h3><p>Профессиональный ремонт замков Cisa (Италия).</p><div class="price">от 3000 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card"><img src="img\keys\6.jpg" alt="Замена замка"><div class="service-content"><h3>Замена замка</h3><p>Замена любого типа замков на дверях и авто.</p><div class="price">от 1200 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card"><img src="img/keys/23.jpg" alt="Вскрытие сейфа"><div class="service-content"><h3>Вскрытие сейфа</h3><p>Аккуратное вскрытие сейфов любой сложности.</p><div class="price">от 3500 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card"><img src="img/keys/24.jpg" alt="Ремонт замка зажигания"><div class="service-content"><h3>Ремонт замка зажигания</h3><p>Диагностика и ремонт замков зажигания.</p><div class="price">от 2500 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card"><img src="img\keys\7.jpg" alt="Врезка в металлическую дверь"><div class="service-content"><h3>Врезка в металл</h3><p>Врезка замков в металлические двери любой сложности.</p><div class="price">от 3000 ₽</div><div class="service-buttons"><a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a><a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a><a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a></div></div></div>
+
+      <div class="service-card service-card-highlight"><div class="service-content"><h3>Ремонт, программирование авто ключей</h3><p>Диагностика, ремонт, восстановление и программирование ключей для любых автомобилей.</p><div class="service-buttons"><a href="cars.html" class="btn btn-primary">Подробнее →</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-title">
+      <span>О нас</span>
+      <h2>Работаем аккуратно и профессионально</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-content">
+        <p class="about-main-text">Более 10 лет опыта вскрытия и ремонта замков любой сложности. Работаем с различными типами дверных и автомобильных замков по Каменску-Уральскому и области.</p>
+
+        <div class="about-features">
+          <div class="feature-item">
+            <i class="fas fa-tools"></i>
+            <div>
+              <h4>Свой специнструмент</h4>
+              <p>Профессиональное оборудование замков любой сложности</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Быстрый выезд</h4>
+              <p>Приезжаем в течение 30-60 минут по городу</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-certificate"></i>
+            <div>
+              <h4>Гарантия на все работы</h4>
+              <p>Даем гарантию до 1 года на ремонт и замену замков</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <div>
+              <h4>Без повреждений</h4>
+              <p>Гарантируем сохранность двери и замка при вскрытии</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-compare">
+        <div class="compare-badge">Свой специнструмент</div>
+        <div class="compare-container" id="compareContainer">
+          <img src="img/keys/after.jpg" alt="До" id="compareBefore">
+          <img src="img/keys/before.jpg" alt="После" id="compareAfter">
+          <div class="compare-slider" id="compareSlider">
+            <div class="compare-handle"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-gallery">
+      <div class="swiper gallery-swiper">
+        <div class="swiper-wrapper" id="galleryWrapper"></div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="container">
+    <div class="section-title"><span>Как работаем</span><h2>Этапы работы</h2></div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-icon"><i class="fas fa-phone-alt"></i></div>
+        <h3>Заявка</h3>
+        <p>Вы звоните или пишете в Telegram. Уточняем проблему и стоимость.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-icon"><i class="fas fa-car"></i></div>
+        <h3>Выезд мастера</h3>
+        <p>Специалист выезжает к вам за 30-60 минут. Точно в оговоренное время.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-icon"><i class="fas fa-stethoscope"></i></div>
+        <h3>Диагностика</h3>
+        <p>Проводим полную диагностику замка, называем точную стоимость.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-icon"><i class="fas fa-wrench"></i></div>
+        <h3>Работа</h3>
+        <p>Выполняем работу аккуратно, без повреждений.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-icon"><i class="fas fa-file-signature"></i></div>
+        <h3>Гарантия</h3>
+        <p>Выдаём гарантийный талон до 1 года на все виды работ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="container">
+    <div class="section-title"><span>Отзывы</span><h2>Что говорят клиенты</h2></div>
+    <div class="swiper reviews-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><i class="fas fa-quote-left" style="color:#ff6b00;opacity:0.15;font-size:48px;margin-bottom:16px;display:block"></i><p>«Оперативно приехал и вскрыл дверь без повреждений. Всё быстро и аккуратно. Даже царапин не осталось!»</p><div class="review-name">Алексей</div><div class="review-date">15.02.2025</div></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><i class="fas fa-quote-left" style="color:#ff6b00;opacity:0.15;font-size:48px;margin-bottom:16px;display:block"></i><p>«Меняли замок Cisa. Отличная работа и адекватная цена. Мастер приехал через 20 минут, заменил всё аккуратно. Рекомендую.»</p><div class="review-name">Ирина</div><div class="review-date">03.03.2025</div></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><i class="fas fa-quote-left" style="color:#ff6b00;opacity:0.15;font-size:48px;margin-bottom:16px;display:block"></i><p>«Помог открыть автомобиль поздно вечером. Спасибо за оперативность. Вежливый, быстрый, без лишних вопросов.»</p><div class="review-name">Максим</div><div class="review-date">20.02.2025</div></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><i class="fas fa-quote-left" style="color:#ff6b00;opacity:0.15;font-size:48px;margin-bottom:16px;display:block"></i><p>«Отличный сервис! Починили сложный замок Kale. Цена порадовала, дали гарантию. Буду советовать знакомым.»</p><div class="review-name">Ольга</div><div class="review-date">10.03.2025</div></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="container">
+    <div class="cta">
+      <i class="fas fa-lock-open" style="font-size: 64px; margin-bottom: 36px;"></i>
+      <h2>Нужна помощь с замком?</h2>
+      <p>Свяжитесь удобным способом — быстро проконсультируем и сориентируем по стоимости. Выезд по Каменску-Уральскому от 30 минут.</p>
+      <div class="cta-buttons">
+        <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Позвонить</a>
+        <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i> Telegram</a>
+        <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="20" height="20"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg> MAX</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© 2026 • Вскрытие и ремонт замков • Каменск-Уральский • Работаем круглосуточно</div>
+</footer>
+
+<!-- Фиксированный виджет с кнопками -->
+<div class="fixed-buttons">
+  <a href="tel:+79999999999" class="fixed-btn fixed-btn-phone" title="Позвонить">
+    <i class="fas fa-phone-alt"></i>
+  </a>
+  <a href="https://t.me/maxlock_demo" target="_blank" class="fixed-btn fixed-btn-telegram" title="Telegram">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+  <a href="https://max.im/maxlock" target="_blank" class="fixed-btn fixed-btn-max" title="MAX">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="22" height="22">
+      <path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/>
+    </svg>
+  </a>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/js/lightbox.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

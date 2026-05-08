@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>MAX LOCK | Ремонт и программирование автоключей</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="img/fav.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/fav.png">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style_cars.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-wrapper">
+    <img class="logo-img" src="img/logo.png" alt="MAX LOCK">
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="header-actions">
+      <a href="tel:+79999999999" class="header-phone"><i class="fas fa-phone-alt"></i><span>+7 (999) 999-99-99</span></a>
+      <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-primary header-btn"><i class="fab fa-telegram-plane"></i> Telegram</a>
+      <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline header-btn btn-max-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18">
+          <path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/>
+        </svg>
+        MAX
+      </a>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" id="closeMenuBtn">&times;</button>
+    <div class="mobile-nav">
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="mobile-contacts">
+      <div class="contact-item"><i class="fas fa-phone-alt"></i><a href="tel:+79999999999">+7 (999) 999-99-99</a></div>
+      <div class="contact-item"><i class="fab fa-telegram-plane"></i><a href="https://t.me/maxlock_demo">Telegram</a></div>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="20" height="20">
+          <path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/>
+        </svg>
+        <a href="https://max.im/maxlock" target="_blank">MAX</a>
+      </div>
+    </div>
+  </div>
+</header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+<div class="hero-full">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Ремонт и восстановление <span class="highlight">автоключей</span><br> для любых марок
+        </h1>
+        <p class="hero-desc">
+          Профессиональный ремонт, восстановление и программирование автомобильных ключей. 
+          Чип-ключи, Smart Key, брелоки сигнализаций — работаем со всеми системами.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item"><h3><i class="fas fa-key"></i> 3000+</h3><span>восстановленных ключей</span></div>
+          <div class="stat-item"><h3><i class="fa fa-clock"></i> 24/7</h3><span>круглосуточно</span></div>
+        </div>
+        <div style="display: flex; gap: 18px; flex-wrap: wrap; margin-top: 36px;">
+          <a href="#contacts" class="btn btn-primary"><i class="fas fa-bolt"></i> Связаться сейчас</a>
+          <a href="#services" class="btn btn-outline"><i class="fas fa-cogs"></i> Услуги</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="video-cover" id="videoCoverBtn">
+          <img src="img/cars/3.jpg" alt="Видео обзор">
+          <div class="play-button-overlay">
+            <i class="fas fa-play"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title"><span>Услуги</span><h2>Ремонт и обслуживание автоключей</h2></div>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="img/cars/chip.jpg" alt="Ремонт чип-ключей">
+        <div class="service-content">
+          <h3>Ремонт чип-ключей</h3>
+          <p>Восстановление неработающих чип-ключей, замена корпусов, батареек, кнопок.</p>
+          <div class="service-buttons">
+            <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a>
+            <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="img/cars/smart.jpg" alt="Smart Key">
+        <div class="service-content">
+          <h3>Smart Key</h3>
+          <p>Полное программирование ключей бесключевого доступа. Добавление новых, удаление утерянных.</p>
+          <div class="service-buttons">
+            <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a>
+            <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="img/cars/2.jpg" alt="Восстановление по VIN">
+        <div class="service-content">
+          <h3>Восстановление по VIN</h3>
+          <p>Изготовление нового ключа при полной утере. По VIN-коду сделаем и запрограммируем ключ.</p>
+          <div class="service-buttons">
+            <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a>
+            <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="img/cars/brel.jpg" alt="Ремонт брелоков">
+        <div class="service-content">
+          <h3>Ремонт брелоков</h3>
+          <p>Восстановление брелоков автосигнализаций, замена кнопок, корпусов, пропайка контактов.</p>
+          <div class="service-buttons">
+            <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a>
+            <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="img/cars/clone.jpg" alt="Клонирование">
+        <div class="service-content">
+          <h3>Клонирование ключей</h3>
+          <p>Быстрое клонирование готового ключа без доступа к автомобилю. Экономный вариант.</p>
+          <div class="service-buttons">
+            <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a>
+            <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="img/cars/diag.jpg" alt="Диагностика">
+        <div class="service-content">
+          <h3>Диагностика</h3>
+          <p>Проверка системы, считывание кодов ошибок, ремонт блоков иммобилайзера, адаптация ключей.</p>
+          <div class="service-buttons">
+            <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i>Позвонить</a>
+            <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="18" height="18"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <div class="section-title"><span>Как работаем</span><h2>Этапы восстановления ключа</h2></div>
+    <div class="process-steps">
+      <div class="step-card"><div class="step-number">01</div><h3>Диагностика</h3><p>Определяем причину неисправности</p></div>
+      <div class="step-card"><div class="step-number">02</div><h3>Согласование</h3><p>Называем точную стоимость и сроки</p></div>
+      <div class="step-card"><div class="step-number">03</div><h3>Работа</h3><p>Восстанавливаем ключ или программируем новый</p></div>
+      <div class="step-card"><div class="step-number">04</div><h3>Проверка</h3><p>Тестируем на вашем авто</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="text-slider-section">
+  <div class="container">
+    <div class="section-title"><span>О нас</span><h2>Почему выбирают нас</h2></div>
+    <div class="text-slider-wrapper">
+      <div class="text-slider-content">
+        <!-- Текст над карточками — 2 абзаца -->
+        <p class="advantages-intro">Работаем с 2015 года. За это время восстановили более 5000 ключей для довольных клиентов. Используем только профессиональное оборудование и оригинальные заготовки.</p>
+        <p class="advantages-intro">Доверяют нам, потому что мы гарантируем качество, соблюдаем сроки и несём ответственность за результат. Все работы выполняются на месте в присутствии клиента.</p>
+        
+        <!-- Карточки преимуществ -->
+        <div class="advantages-grid">
+          <div class="advantage-card">
+            <i class="fas fa-microchip"></i>
+            <h4>Оборудование</h4>
+            <p>Профессиональные программаторы</p>
+          </div>
+          <div class="advantage-card">
+            <i class="fas fa-clock"></i>
+            <h4>Быстро и качественно</h4>
+            <p>Среднее время работы — от 30 минут</p>
+          </div>
+          <div class="advantage-card">
+            <i class="fas fa-shield-alt"></i>
+            <h4>Гарантия 6 месяцев</h4>
+            <p>На все виды работ и ключи</p>
+          </div>
+          <div class="advantage-card">
+            <i class="fas fa-car"></i>
+            <h4>Любые марки авто</h4>
+            <p>Отечественные, европейские, азиатские</p>
+          </div>
+        </div>
+        
+        <!-- Ссылка на главную страницу (кнопка primary) -->
+        <div class="more-services">
+          <p>Также занимаемся вскрытием и ремонтом замков любой сложности</p>
+          <a href="index.html" class="btn btn-primary"><i class="fas fa-arrow-right"></i> Подробнее</a>
+        </div>
+      </div>
+      <div class="slider-container">
+        <div class="swiper cars-slider">
+          <div class="swiper-wrapper" id="carsSliderWrapper"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="container">
+    <div class="section-title"><span>Отзывы</span><h2>Что говорят клиенты</h2></div>
+    <div class="swiper reviews-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>«Отлично восстановили ключ от Тойоты. Быстро, качественно.»</p><div class="review-name">Андрей</div><div class="review-date">15.03.2026</div></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>«Потерял единственный ключ от BMW. По VIN сделали новый.»</p><div class="review-name">Максим</div><div class="review-date">02.03.2026</div></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>«Сломалась кнопка на брелоке. Заменили быстро.»</p><div class="review-name">Елена</div><div class="review-date">20.02.2026</div></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><p>«Долго не могли запрограммировать Smart Key. Сделали за час.»</p><div class="review-name">Дмитрий</div><div class="review-date">10.02.2026</div></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contacts">
+  <div class="container">
+    <div class="cta">
+      <i class="fas fa-key" style="font-size: 64px; margin-bottom: 36px;"></i>
+      <h2>Нужен ремонт автоключа?</h2>
+      <p>Звоните или пишите — ответим оперативно. Подберем ключ, восстановим или запрограммируем в кратчайшие сроки. Работаем по Каменск-Уральскому и области.</p>
+      <div class="cta-buttons">
+        <a href="tel:+79999999999" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Позвонить</a>
+        <a href="https://t.me/maxlock_demo" target="_blank" class="btn btn-outline"><i class="fab fa-telegram-plane"></i> Telegram</a>
+        <a href="https://max.im/maxlock" target="_blank" class="btn btn-outline btn-max-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="20" height="20"><path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/></svg> MAX</a>
+      </div>
+      <div class="cta-location">
+        <i class="fas fa-map-marker-alt"></i> Каменск-Уральский и область
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© 2026 • MAX LOCK • Ремонт и программирование автоключей • Каменск-Уральский</div>
+</footer>
+
+<!-- Фиксированный виджет с кнопками -->
+<div class="fixed-buttons">
+  <a href="tel:+79999999999" class="fixed-btn fixed-btn-phone" title="Позвонить">
+    <i class="fas fa-phone-alt"></i>
+  </a>
+  <a href="https://t.me/maxlock_demo" target="_blank" class="fixed-btn fixed-btn-telegram" title="Telegram">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+  <a href="https://max.im/maxlock" target="_blank" class="fixed-btn fixed-btn-max" title="MAX">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="22" height="22">
+      <path fill="currentColor" d="M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z"/>
+    </svg>
+  </a>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script_cars.js"></script>
+
+</body>
+</html>
